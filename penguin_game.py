@@ -9,7 +9,7 @@
 Цвета, анимация, девять испытаний, из них шесть динамических.
 
 Автор: D.A  (c) 2026 D.A
-Лицензия: MIT — см. файл LICENSE.
+Лицензия: CC BY-NC-SA 4.0 — см. файл LICENSE.
 
 Запуск:   python3 penguin_game.py
 Флаги:    --fast (без пауз и печатной машинки)
@@ -18,7 +18,7 @@
 Тесты:    python3 -m unittest discover -s tests -v
 """
 
-WATERMARK = "(c) D.A"
+WATERMARK = "(c) 2026 D.A · CC BY-NC-SA 4.0"
 VERSION = "2.0"
 
 import argparse
